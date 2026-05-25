@@ -1,0 +1,13 @@
+# PlatformIO build files and directories
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+*.hex
+*.elf
+*.bin
+
+# OS specific files
+.DS_Store
+Thumbs.db
